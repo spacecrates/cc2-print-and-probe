@@ -1,0 +1,246 @@
+{
+  "schema": "cc2.print_and_probe_capture.v1",
+  "captured_at": "2026-12-08T07:04:39+00:00",
+  "mode": "canary_ladder_r05_m005",
+  "stylus": {
+    "center_x_mm": 128.0,
+    "center_y_mm": 126.5,
+    "nominal_height_mm": 22.0,
+    "dome_radius_mm": 2.5,
+    "base_radius_mm": 13.0
+  },
+  "probe_settings": {
+    "trigger_force_g": 120,
+    "samples": 1,
+    "probe_speed_mm_s": 2,
+    "safe_travel_z_mm": 34.0
+  },
+  "expected_points": 12,
+  "captured_points": 12,
+  "complete": true,
+  "readings": [
+    {
+      "id": "bed_ref_W",
+      "kind": "bed_ref",
+      "bed_x": 58.0,
+      "bed_y": 126.5,
+      "head_x": null,
+      "head_y": null,
+      "start_z": 6.0,
+      "t_s": 140.49,
+      "actual_x": 58.0011,
+      "actual_y": 126.4977,
+      "z_hit": 0.31291,
+      "z_samples_seen": [
+        0.31291
+      ],
+      "nozzle_temp_c": 86,
+      "bed_temp_c": null
+    },
+    {
+      "id": "apex_ref_1",
+      "kind": "apex_ref",
+      "bed_x": 128.0,
+      "bed_y": 126.5,
+      "head_x": 0.0,
+      "head_y": 0.0,
+      "start_z": 27.0,
+      "t_s": 150.49,
+      "actual_x": 128.0014,
+      "actual_y": 126.4977,
+      "z_hit": 22.40791,
+      "z_samples_seen": [
+        22.40791
+      ],
+      "nozzle_temp_c": 83,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_open_slope_W",
+      "kind": "apex_slope",
+      "bed_x": 126.62,
+      "bed_y": 126.5,
+      "head_x": 1.38,
+      "head_y": -0.0,
+      "start_z": 27.0,
+      "t_s": 159.49,
+      "actual_x": 126.6183,
+      "actual_y": 126.4977,
+      "z_hit": 21.97041,
+      "z_samples_seen": [
+        21.97041,
+        21.97041
+      ],
+      "nozzle_temp_c": 80,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_open_slope_E",
+      "kind": "apex_slope",
+      "bed_x": 129.38,
+      "bed_y": 126.5,
+      "head_x": -1.38,
+      "head_y": -0.0,
+      "start_z": 27.0,
+      "t_s": 167.49,
+      "actual_x": 129.3782,
+      "actual_y": 126.5039,
+      "z_hit": 22.28291,
+      "z_samples_seen": [
+        22.28291,
+        22.28291
+      ],
+      "nozzle_temp_c": 78,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_open_slope_S",
+      "kind": "apex_slope",
+      "bed_x": 128.0,
+      "bed_y": 125.12,
+      "head_x": -0.0,
+      "head_y": 1.38,
+      "start_z": 27.0,
+      "t_s": 175.49,
+      "actual_x": 127.9951,
+      "actual_y": 125.1208,
+      "z_hit": 22.25791,
+      "z_samples_seen": [
+        22.25791
+      ],
+      "nozzle_temp_c": 75,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_open_slope_N",
+      "kind": "apex_slope",
+      "bed_x": 128.0,
+      "bed_y": 127.88,
+      "head_x": -0.0,
+      "head_y": -1.38,
+      "start_z": 27.0,
+      "t_s": 184.49,
+      "actual_x": 128.0014,
+      "actual_y": 127.8807,
+      "z_hit": 21.97041,
+      "z_samples_seen": [
+        21.97041,
+        21.97041
+      ],
+      "nozzle_temp_c": 73,
+      "bed_temp_c": null
+    },
+    {
+      "id": "bed_ref_post",
+      "kind": "bed_ref",
+      "bed_x": 198.0,
+      "bed_y": 126.5,
+      "head_x": null,
+      "head_y": null,
+      "start_z": 6.0,
+      "t_s": 933.49,
+      "actual_x": 198.0016,
+      "actual_y": 126.4977,
+      "z_hit": 0.54291,
+      "z_samples_seen": [
+        0.54291,
+        0.54291
+      ],
+      "nozzle_temp_c": 30,
+      "bed_temp_c": null
+    },
+    {
+      "id": "apex_ref_final",
+      "kind": "apex_ref",
+      "bed_x": 128.0,
+      "bed_y": 126.5,
+      "head_x": 0.0,
+      "head_y": 0.0,
+      "start_z": 27.0,
+      "t_s": 943.49,
+      "actual_x": 128.0014,
+      "actual_y": 126.4977,
+      "z_hit": 22.38041,
+      "z_samples_seen": [
+        22.38041,
+        22.38041
+      ],
+      "nozzle_temp_c": 30,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_close_slope_W",
+      "kind": "apex_slope",
+      "bed_x": 126.62,
+      "bed_y": 126.5,
+      "head_x": 1.38,
+      "head_y": -0.0,
+      "start_z": 27.0,
+      "t_s": 951.49,
+      "actual_x": 126.6183,
+      "actual_y": 126.4977,
+      "z_hit": 21.94041,
+      "z_samples_seen": [
+        21.94041,
+        21.94041
+      ],
+      "nozzle_temp_c": 30,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_close_slope_E",
+      "kind": "apex_slope",
+      "bed_x": 129.38,
+      "bed_y": 126.5,
+      "head_x": -1.38,
+      "head_y": -0.0,
+      "start_z": 27.0,
+      "t_s": 965.49,
+      "actual_x": 129.3782,
+      "actual_y": 126.5039,
+      "z_hit": 22.25291,
+      "z_samples_seen": [
+        22.25291
+      ],
+      "nozzle_temp_c": 30,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_close_slope_S",
+      "kind": "apex_slope",
+      "bed_x": 128.0,
+      "bed_y": 125.12,
+      "head_x": -0.0,
+      "head_y": 1.38,
+      "start_z": 27.0,
+      "t_s": 974.49,
+      "actual_x": 127.9951,
+      "actual_y": 125.1208,
+      "z_hit": 22.22541,
+      "z_samples_seen": [
+        22.22541,
+        22.22541
+      ],
+      "nozzle_temp_c": 30,
+      "bed_temp_c": null
+    },
+    {
+      "id": "canary_close_slope_N",
+      "kind": "apex_slope",
+      "bed_x": 128.0,
+      "bed_y": 127.88,
+      "head_x": -0.0,
+      "head_y": -1.38,
+      "start_z": 27.0,
+      "t_s": 982.49,
+      "actual_x": 128.0014,
+      "actual_y": 127.8807,
+      "z_hit": 21.93791,
+      "z_samples_seen": [
+        21.93791
+      ],
+      "nozzle_temp_c": 30,
+      "bed_temp_c": null
+    }
+  ]
+}

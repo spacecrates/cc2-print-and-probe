@@ -1,0 +1,17 @@
+# Local secrets / printer credentials (never commit!)
+.env
+*.env
+*.key
+*.pem
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated G-code & temporary raw capture logs
+gcode/
+*.jsonl
+*.tmp
+.DS_Store

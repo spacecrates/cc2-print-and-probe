@@ -1,0 +1,50 @@
+MIT License
+
+Copyright (c) 2026 Philip Woodson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+
+License Scope & Third-Party Copyleft Notices:
+
+1. Original works under the MIT License (above):
+   - scripts/*.py
+   - cad/*.py
+   - models/cc2_pin_r25.stl, models/cc2_verification_canary.stl
+   - data/cc2_pin3mm_v2_part1.json, data/cc2_pin3mm_v2_part2.json,
+     data/cc2_pin3mm_v2_final_report.json, data/cc2_canary_ladder_*.json,
+     data/cc2_self_test_plan.json
+   - README.md, COMPATIBILITY.md, requirements.txt, docs/images/*
+
+2. Third-party and derived works under GPL-3.0 / AGPL-3.0:
+   - profiles/elegoo-centauri-carbon.json is included verbatim from
+     PancakeSlicer (https://github.com/zimengxiong/pancakeslicer, AGPL-3.0),
+     derived from the OpenCentauri community CAD assembly CC_v150.step
+     (https://github.com/OpenCentauri/cad, GPL-3.0).
+   - profiles/elegoo-centauri-carbon-2.json,
+     models/cc2_measured_toolhead_envelope.stl, and
+     models/cc2_measured_toolhead_envelope.step.zip are modified/derived works
+     (modified 2026-12-08: lower toolhead underside Z < 20 mm replaced with
+     live load-cell measurements from an Elegoo Centauri Carbon 2; nozzle cone,
+     heater block, upper carriage Z >= 20 mm, and X-gantry boxes preserved from
+     elegoo-centauri-carbon.json) and are distributed under the terms of
+     AGPL-3.0 / GPL-3.0.
+   - Full license texts are provided in LICENSES/AGPL-3.0.txt and
+     LICENSES/GPL-3.0.txt.

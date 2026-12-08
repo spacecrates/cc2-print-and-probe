@@ -1,0 +1,124 @@
+{
+  "schema": "cc2.canary_ladder_report.v1",
+  "timestamp": "2026-12-08T07:31:38.736452+00:00",
+  "captures": [
+    "data/cc2_pin3mm_v2_part1.json",
+    "data/cc2_pin3mm_v2_part2.json"
+  ],
+  "calibration": {
+    "last_pass_margin_mm": -0.05,
+    "first_fail_margin_mm": -0.15,
+    "target_safety_buffer_mm": 0.3,
+    "min_above_last_pass_mm": 0.15,
+    "raw_calibrated_flex_mm": 0.15,
+    "final_flex_margin_mm": 0.0,
+    "clamped_at_zero": false,
+    "note": "Set to 0.0 mm in final exported profile because PancakeSlicer applies margin=0.3 mm / lateral_margin=0.3 mm on top (yielding +0.45 mm effective clearance above first audible graze at -0.15 mm)."
+  },
+  "final_profile": "profiles/elegoo-centauri-carbon-2.json",
+  "final_profile_boxes": 834,
+  "cc2_vs_cc1": {
+    "compared_points": 539,
+    "min_delta_mm": -1.204,
+    "max_delta_mm": 16.399,
+    "mean_delta_mm": 3.249
+  },
+  "rungs": [
+    {
+      "rung": 1,
+      "margin_mm": 0.4,
+      "capture": "data/cc2_canary_ladder_r01_p040_capture.json",
+      "evaluation": {
+        "passed": true,
+        "still_standing": true,
+        "dome_radius_mm": 2.5,
+        "h_open_mm": 22.1275,
+        "h_close_mm": 22.0975,
+        "dz_mm": -0.03,
+        "dx_mm": -0.0019,
+        "dy_mm": -0.0057,
+        "dxy_mm": 0.006,
+        "cum_dz_mm": -0.03,
+        "cum_dxy_mm": 0.006
+      }
+    },
+    {
+      "rung": 2,
+      "margin_mm": 0.25,
+      "capture": "data/cc2_canary_ladder_r02_p025_capture.json",
+      "evaluation": {
+        "passed": true,
+        "still_standing": true,
+        "dome_radius_mm": 2.5,
+        "h_open_mm": 22.125,
+        "h_close_mm": 22.1075,
+        "dz_mm": -0.0175,
+        "dx_mm": -0.0076,
+        "dy_mm": 0.0094,
+        "dxy_mm": 0.0121,
+        "cum_dz_mm": -0.02,
+        "cum_dxy_mm": 0.1168
+      }
+    },
+    {
+      "rung": 3,
+      "margin_mm": 0.15,
+      "capture": "data/cc2_canary_ladder_r03_p015_capture.json",
+      "evaluation": {
+        "passed": true,
+        "still_standing": true,
+        "dome_radius_mm": 2.5,
+        "h_open_mm": 22.1125,
+        "h_close_mm": 22.075,
+        "dz_mm": -0.0375,
+        "dx_mm": 0.0076,
+        "dy_mm": 0.0189,
+        "dxy_mm": 0.0203,
+        "cum_dz_mm": -0.0525,
+        "cum_dxy_mm": 0.06
+      }
+    },
+    {
+      "rung": 4,
+      "margin_mm": 0.05,
+      "capture": "data/cc2_canary_ladder_r04_p005_capture.json",
+      "evaluation": {
+        "passed": true,
+        "still_standing": true,
+        "dome_radius_mm": 2.5,
+        "h_open_mm": 22.1125,
+        "h_close_mm": 22.045,
+        "dz_mm": -0.0675,
+        "dx_mm": -0.0038,
+        "dy_mm": -0.0057,
+        "dxy_mm": 0.0068,
+        "cum_dz_mm": -0.0825,
+        "cum_dxy_mm": 0.0289
+      }
+    },
+    {
+      "rung": 5,
+      "margin_mm": -0.05,
+      "capture": "data/cc2_canary_ladder_r05_m005_capture.json",
+      "evaluation": {
+        "passed": true,
+        "still_standing": true,
+        "dome_radius_mm": 2.5,
+        "h_open_mm": 22.095,
+        "h_close_mm": 22.0675,
+        "dz_mm": -0.0275,
+        "dx_mm": 0.0,
+        "dy_mm": -0.0,
+        "dxy_mm": 0.0,
+        "cum_dz_mm": -0.06,
+        "cum_dxy_mm": 0.1039
+      }
+    },
+    {
+      "rung": 6,
+      "margin_mm": -0.15,
+      "result": "STOPPED_ON_AUDIBLE_GRAZE",
+      "note": "User reported very slight audible contact (stylus did not break); stopped immediately to lock empirical touch threshold."
+    }
+  ]
+}
