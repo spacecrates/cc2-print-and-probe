@@ -12,6 +12,8 @@ Non-planar slicing (e.g., [PancakeSlicer](https://github.com/zimengxiong/pancake
 
 Because the Elegoo Centauri Carbon 2 has four strain-gauge load cells mounted **under the build plate**, any upward contact force transmitted through a rigid PLA pin printed on the bed triggers Klipper's stock `PROBE` command the instant *any* part of the toolhead underside touches the pin — **no firmware mods, rooting, or external probes required**.
 
+This also means the exact same workflow can be used to map **any custom fan shroud, high-clearance non-planar duct, or toolhead mod** installed on the CC2 — without needing CAD files or manual caliper measurements. (The included profile was measured on a stock CC2 toolhead; custom shrouds and toolhead mods haven't been tested yet, though the pipeline is ready for them whenever you swap hardware.)
+
 ---
 
 ## Quick Start: Use the Verified CC2 Profile Directly
@@ -80,7 +82,9 @@ Because PancakeSlicer applies its own `margin = 0.3 mm` and `lateral_margin = 0.
 
 ---
 
-## Reproducing or Adapting for Another Toolhead / Mod
+## Reproducing or Mapping Custom Shrouds & Toolhead Mods
+
+If you install a **custom fan shroud, aftermarket blower duct, or other toolhead mod** on your CC2 (or want to re-verify your own printer's tolerances), you can run this exact pipeline to generate a custom `orca.head_envelope.v1` profile for your setup — just pass `--no-perimeter-trim` to `process_cc2_head_profile.py` if your custom shroud extends outside the stock CC2 XY footprint.
 
 ### Prerequisites
 - Python 3.10+ (`pip install -r requirements.txt`; `build123d` / `trimesh` / `Pillow` are only needed if regenerating CAD models or renders).
